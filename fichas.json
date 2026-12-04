@@ -1,0 +1,1885 @@
+[
+{
+"molde": "167",
+"denominacion": "Tapa 3015",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 167 - Tapa 3015 - Maquina 5.pdf"
+},
+{
+"molde": "167",
+"denominacion": "Tapa 3015",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 167 - Tapa 3015 - Maquina 7.pdf"
+},
+{
+"molde": "176",
+"denominacion": "Base 3075",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 176 - Base 3075 - Maquina 11.pdf"
+},
+{
+"molde": "176",
+"denominacion": "Base 3075",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 176 - Base 3075 - Maquina 5.pdf"
+},
+{
+"molde": "176",
+"denominacion": "Base 3075 PVC rigido",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 176 - Base 3075 PVC rigido - Maquina 9.pdf"
+},
+{
+"molde": "176",
+"denominacion": "Cuerpo 3015 PVC rigido",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 176 - Cuerpo 3015 PVC rigido - Maquina 9.pdf"
+},
+{
+"molde": "196",
+"denominacion": "Base Caja 3454 PS",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 196 - Base Caja 3454 PS - Maquina 12.pdf"
+},
+{
+"molde": "196",
+"denominacion": "Base Caja 3454 PS",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 196 - Base Caja 3454 PS - Maquina 2.pdf"
+},
+{
+"molde": "2",
+"denominacion": "Base Caja 3452 PS",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 2 - Base Caja 3452 PS - Maquina 2.pdf"
+},
+{
+"molde": "2",
+"denominacion": "Base Caja 3452 PS",
+"maquina": 3,
+"version": "Principal",
+"archivo": "Molde 2 - Base Caja 3452 PS - Maquina 3.pdf"
+},
+{
+"molde": "209",
+"denominacion": "Tapa Opaca NUO.24 el.",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 209 - Tapa Opaca NUO.24 el. - Maquina 7.pdf"
+},
+{
+"molde": "21",
+"denominacion": "Tapa 3302 PS",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 21 - Tapa 3302 PS - Maquina 8.pdf"
+},
+{
+"molde": "210",
+"denominacion": "Carcasa NUOVA 24 elem",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 210 - Carcasa NUOVA 24 elem - Maquina 5.pdf"
+},
+{
+"molde": "212",
+"denominacion": "Torn. plastico cierre 24 elementos",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 212 - Torn. plastico cierre 24 elementos - Maquina 8.pdf"
+},
+{
+"molde": "214",
+"denominacion": "Base 3624 Sup.NUO.24e",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 214 - Base 3624 Sup.NUO.24e - Maquina 7.pdf"
+},
+{
+"molde": "215",
+"denominacion": "Tapeta ciega pretroq. NUOVA",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 215 - Tapeta ciega pretroq. NUOVA - Maquina 2.pdf"
+},
+{
+"molde": "217",
+"denominacion": "Portaguias 24 elem.",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 217 - Portaguias 24 elem. - Maquina 12.pdf"
+},
+{
+"molde": "217",
+"denominacion": "Portaguias 24 elem.",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 217 - Portaguias 24 elem. - Maquina 8.pdf"
+},
+{
+"molde": "218",
+"denominacion": "Tapa Opaca NUO 36 el.",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 218 - Tapa Opaca NUO 36 el. - Maquina 7.pdf"
+},
+{
+"molde": "218",
+"denominacion": "Tapa Trans. NUO 36el.",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 218 - Tapa Trans. NUO 36el. - Maquina 5.pdf"
+},
+{
+"molde": "218",
+"denominacion": "Tapa Trans. NUO 36el.",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 218 - Tapa Trans. NUO 36el. - Maquina 7.pdf"
+},
+{
+"molde": "219",
+"denominacion": "Carcasa NUOVA 36 el.",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 219 - Carcasa NUOVA 36 el. - Maquina 9.pdf"
+},
+{
+"molde": "23",
+"denominacion": "Tapa 3304 PS",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 23 - Tapa 3304 PS - Maquina 2.pdf"
+},
+{
+"molde": "245",
+"denominacion": "Tapa 3312 BN 12 elem.",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 245 - Tapa 3312 BN 12 elem. - Maquina 2.pdf"
+},
+{
+"molde": "246",
+"denominacion": "Base 3340 PS",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 246 - Base 3340 PS - Maquina 7.pdf"
+},
+{
+"molde": "247",
+"denominacion": "Base 3308 PS 8 elem.",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 247 - Base 3308 PS 8 elem. - Maquina 10.pdf"
+},
+{
+"molde": "247",
+"denominacion": "Base 3314 PS 12 e.",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 247 - Base 3314 PS 12 e. - Maquina 10.pdf"
+},
+{
+"molde": "247",
+"denominacion": "Base 3314 PS 12 e.",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 247 - Base 3314 PS 12 e. - Maquina 7.pdf"
+},
+{
+"molde": "248",
+"denominacion": "Tapa 3324 Blanco Niev",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 248 - Tapa 3324 Blanco Niev - Maquina 7.pdf"
+},
+{
+"molde": "249",
+"denominacion": "Base 3312 PS 12 e.",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 249 - Base 3312 PS 12 e. - Maquina 7.pdf"
+},
+{
+"molde": "249",
+"denominacion": "Base 3318 PS 18 elem.",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 249 - Base 3318 PS 18 elem. - Maquina 7.pdf"
+},
+{
+"molde": "255",
+"denominacion": "Tapa 3318 PS 18 elem.",
+"maquina": 2,
+"version": "Antigua 1",
+"archivo": "Molde 255 - Tapa 3318 PS 18 elem. - Maquina 2 - Antigua 1.pdf"
+},
+{
+"molde": "255",
+"denominacion": "Tapa 3318 PS 18 elem.",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 255 - Tapa 3318 PS 18 elem. - Maquina 2.pdf"
+},
+{
+"molde": "27",
+"denominacion": "Base 3411 BN NUOVA",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 27 - Base 3411 BN NUOVA - Maquina 9.pdf"
+},
+{
+"molde": "271",
+"denominacion": "Puerta PC 3904 FME",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 271 - Puerta PC 3904 FME - Maquina 12.pdf"
+},
+{
+"molde": "271",
+"denominacion": "Puerta PC 3904 FME",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 271 - Puerta PC 3904 FME - Maquina 8.pdf"
+},
+{
+"molde": "273",
+"denominacion": "Base 3912 ABS Famatel",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 273 - Base 3912 ABS Famatel - Maquina 10.pdf"
+},
+{
+"molde": "273",
+"denominacion": "Base 3912 ABS Famatel",
+"maquina": 7,
+"version": "Antigua",
+"archivo": "Molde 273 - Base 3912 ABS Famatel - Maquina 7 - Antigua.pdf"
+},
+{
+"molde": "273",
+"denominacion": "Base 3912 ABS Famatel",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 273 - Base 3912 ABS Famatel - Maquina 7.pdf"
+},
+{
+"molde": "274",
+"denominacion": "Carcasa ABS 3912 FME",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 274 - Carcasa ABS 3912 FME - Maquina 10.pdf"
+},
+{
+"molde": "274",
+"denominacion": "Carcasa ABS 3912 FME",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 274 - Carcasa ABS 3912 FME - Maquina 9.pdf"
+},
+{
+"molde": "275",
+"denominacion": "Puerta PC 3912 FME",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 275 - Puerta PC 3912 FME - Maquina 2.pdf"
+},
+{
+"molde": "275",
+"denominacion": "Puerta PC 3912 FME",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 275 - Puerta PC 3912 FME - Maquina 9.pdf"
+},
+{
+"molde": "276",
+"denominacion": "Tornillo precintable Acqua",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 276 - Tornillo precintable Acqua - Maquina 12.pdf"
+},
+{
+"molde": "276",
+"denominacion": "Tornillo precintable Acqua",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 276 - Tornillo precintable Acqua - Maquina 2.pdf"
+},
+{
+"molde": "276",
+"denominacion": "Tornillo precintable Acqua",
+"maquina": 8,
+"version": "Principal 1",
+"archivo": "Molde 276 - Tornillo precintable Acqua - Maquina 8 - Principal 1.pdf"
+},
+{
+"molde": "276",
+"denominacion": "Tornillo precintable Acqua",
+"maquina": 8,
+"version": "Principal 2",
+"archivo": "Molde 276 - Tornillo precintable Acqua - Maquina 8 - Principal 2.pdf"
+},
+{
+"molde": "276",
+"denominacion": "Tornillo precintable Acqua NEGRO",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 276 - Tornillo precintable Acqua NEGRO - Maquina 2.pdf"
+},
+{
+"molde": "290",
+"denominacion": "Distancial nuevo NUOV",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 290 - Distancial nuevo NUOV - Maquina 8.pdf"
+},
+{
+"molde": "291",
+"denominacion": "Puerta PC 3908 FME",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 291 - Puerta PC 3908 FME - Maquina 12.pdf"
+},
+{
+"molde": "291",
+"denominacion": "Puerta PC 3908 FME",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 291 - Puerta PC 3908 FME - Maquina 7.pdf"
+},
+{
+"molde": "291",
+"denominacion": "Puerta PC 3908 FME",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 291 - Puerta PC 3908 FME - Maquina 9.pdf"
+},
+{
+"molde": "292",
+"denominacion": "Carcasa ABS 3908 FME",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 292 - Carcasa ABS 3908 FME - Maquina 7.pdf"
+},
+{
+"molde": "292",
+"denominacion": "Carcasa ABS 3908 FME NEGRA",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 292 - Carcasa ABS 3908 FME NEGRA - Maquina 7.pdf"
+},
+{
+"molde": "292",
+"denominacion": "Carcasa ABS 3908 FME NEW",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 292 - Carcasa ABS 3908 FME NEW - Maquina 9.pdf"
+},
+{
+"molde": "293",
+"denominacion": "Base 3908 ABS Famatel",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 293 - Base 3908 ABS Famatel - Maquina 10.pdf"
+},
+{
+"molde": "293",
+"denominacion": "Base 3908 ABS Famatel",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 293 - Base 3908 ABS Famatel - Maquina 7.pdf"
+},
+{
+"molde": "293",
+"denominacion": "Base 3908 ABS Famatel",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 293 - Base 3908 ABS Famatel - Maquina 8.pdf"
+},
+{
+"molde": "293",
+"denominacion": "Base 3908 ABS Famatel NEGRA",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 293 - Base 3908 ABS Famatel NEGRA - Maquina 8.pdf"
+},
+{
+"molde": "294",
+"denominacion": "Cubrebornes regleta NUOVA VITA (CORTA)",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 294 - Cubrebornes regleta NUOVA VITA (CORTA) - Maquina 12.pdf"
+},
+{
+"molde": "299",
+"denominacion": "Marco embellec. 3504 (299 A)",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 299 - Marco embellec. 3504 (299 A) - Maquina 8.pdf"
+},
+{
+"molde": "299B",
+"denominacion": "Marco embellec. 3508",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 299B - Marco embellec. 3508 - Maquina 12.pdf"
+},
+{
+"molde": "30",
+"denominacion": "Base 3404 PS B.Nieve",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 30 - Base 3404 PS B.Nieve - Maquina 12.pdf"
+},
+{
+"molde": "307",
+"denominacion": "Bisagra union Acqua Combi IP-65",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 307 - Bisagra union Acqua Combi IP-65 - Maquina 2.pdf"
+},
+{
+"molde": "307",
+"denominacion": "Bisagra union Acqua Combi IP-65",
+"maquina": 3,
+"version": "Principal",
+"archivo": "Molde 307 - Bisagra union Acqua Combi IP-65 - Maquina 3.pdf"
+},
+{
+"molde": "312",
+"denominacion": "Tornillos Acqua Combi",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 312 - Tornillos Acqua Combi - Maquina 12.pdf"
+},
+{
+"molde": "312",
+"denominacion": "Tornillos Acqua Combi",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 312 - Tornillos Acqua Combi - Maquina 2.pdf"
+},
+{
+"molde": "313",
+"denominacion": "Base Acq.Com.230x506",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 313 - Base Acq.Com.230x506 - Maquina 5.pdf"
+},
+{
+"molde": "314A",
+"denominacion": "Carc.Acq.Com.8e+4mod 8el.",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 314A - Carc.Acq.Com.8e+4mod 8el. - Maquina 11.pdf"
+},
+{
+"molde": "314A",
+"denominacion": "Carc.Acq.Com.8e+4mod 8el.",
+"maquina": 6,
+"version": "Antigua 1",
+"archivo": "Molde 314A - Carc.Acq.Com.8e+4mod 8el. - Maquina 6 - Antigua 1.pdf"
+},
+{
+"molde": "314A",
+"denominacion": "Carc.Acq.Com.8e+4mod 8el.",
+"maquina": 6,
+"version": "Antigua 2",
+"archivo": "Molde 314A - Carc.Acq.Com.8e+4mod 8el. - Maquina 6 - Antigua 2.pdf"
+},
+{
+"molde": "314A",
+"denominacion": "Carc.Acq.Com.8e+4mod 8el.",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 314A - Carc.Acq.Com.8e+4mod 8el. - Maquina 6.pdf"
+},
+{
+"molde": "315",
+"denominacion": "Puer.Trans.Acq.Com.8E",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 315 - Puer.Trans.Acq.Com.8E - Maquina 12.pdf"
+},
+{
+"molde": "316",
+"denominacion": "Base Acqua Combi 330x506",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 316 - Base Acqua Combi 330x506 - Maquina 11.pdf"
+},
+{
+"molde": "316",
+"denominacion": "Base Acqua Combi 330x506",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 316 - Base Acqua Combi 330x506 - Maquina 5.pdf"
+},
+{
+"molde": "316",
+"denominacion": "Base Acqua Combi 330x506",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 316 - Base Acqua Combi 330x506 - Maquina 6.pdf"
+},
+{
+"molde": "317",
+"denominacion": "Carcasa 3962",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 317 - Carcasa 3962 - Maquina 11.pdf"
+},
+{
+"molde": "317A",
+"denominacion": "Carcasa.Acq.Comb.13E Ciega",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 317A - Carcasa.Acq.Comb.13E Ciega - Maquina 11.pdf"
+},
+{
+"molde": "321",
+"denominacion": "Base Acqua Combi 330x330",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 321 - Base Acqua Combi 330x330 - Maquina 11.pdf"
+},
+{
+"molde": "321",
+"denominacion": "Base Acqua Combi 330x330",
+"maquina": 6,
+"version": "Antigua",
+"archivo": "Molde 321 - Base Acqua Combi 330x330 - Maquina 6 - Antigua.pdf"
+},
+{
+"molde": "321",
+"denominacion": "Base Acqua Combi 330x330",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 321 - Base Acqua Combi 330x330 - Maquina 6.pdf"
+},
+{
+"molde": "323",
+"denominacion": "Carca.Acq.Com.330x506 ciega",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 323 - Carca.Acq.Com.330x506 ciega - Maquina 5.pdf"
+},
+{
+"molde": "325",
+"denominacion": "Puerta PC 3926 FME",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 325 - Puerta PC 3926 FME - Maquina 11.pdf"
+},
+{
+"molde": "325",
+"denominacion": "Puerta PC 3926 FME",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 325 - Puerta PC 3926 FME - Maquina 6.pdf"
+},
+{
+"molde": "335",
+"denominacion": "Base 3926 ABS Famatel",
+"maquina": 11,
+"version": "Antigua 1",
+"archivo": "Molde 335 - Base 3926 ABS Famatel - Maquina 11 - Antigua 1.pdf"
+},
+{
+"molde": "335",
+"denominacion": "Base 3926 ABS Famatel",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 335 - Base 3926 ABS Famatel - Maquina 11.pdf"
+},
+{
+"molde": "335",
+"denominacion": "Base 3926 ABS Famatel",
+"maquina": 5,
+"version": "Antigua",
+"archivo": "Molde 335 - Base 3926 ABS Famatel - Maquina 5 - Antigua.pdf"
+},
+{
+"molde": "335",
+"denominacion": "Base 3926 ABS Famatel",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 335 - Base 3926 ABS Famatel - Maquina 5.pdf"
+},
+{
+"molde": "335",
+"denominacion": "Base 3926 ABS Famatel",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 335 - Base 3926 ABS Famatel - Maquina 6.pdf"
+},
+{
+"molde": "336",
+"denominacion": "Carcasa ABS 3926 FME",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 336 - Carcasa ABS 3926 FME - Maquina 11.pdf"
+},
+{
+"molde": "336",
+"denominacion": "Carcasa ABS 3926 FME",
+"maquina": 5,
+"version": "Antigua",
+"archivo": "Molde 336 - Carcasa ABS 3926 FME - Maquina 5 - Antigua.pdf"
+},
+{
+"molde": "336",
+"denominacion": "Carcasa ABS 3926 FME",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 336 - Carcasa ABS 3926 FME - Maquina 5.pdf"
+},
+{
+"molde": "336",
+"denominacion": "Carcasa ABS 3926 FME",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 336 - Carcasa ABS 3926 FME - Maquina 6.pdf"
+},
+{
+"molde": "337",
+"denominacion": "Base 3942 ABS Famatel",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 337 - Base 3942 ABS Famatel - Maquina 6.pdf"
+},
+{
+"molde": "338",
+"denominacion": "Carcasa ABS 3942 FME",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 338 - Carcasa ABS 3942 FME - Maquina 5.pdf"
+},
+{
+"molde": "338",
+"denominacion": "Carcasa ABS 3942 FME NEW",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 338 - Carcasa ABS 3942 FME NEW - Maquina 11.pdf"
+},
+{
+"molde": "339",
+"denominacion": "Puerta PC 3942 FME",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 339 - Puerta PC 3942 FME - Maquina 11.pdf"
+},
+{
+"molde": "345",
+"denominacion": "Base 3222 ABS",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 345 - Base 3222 ABS - Maquina 12.pdf"
+},
+{
+"molde": "346",
+"denominacion": "Tapa 3223 Antichoque",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 346 - Tapa 3223 Antichoque - Maquina 5.pdf"
+},
+{
+"molde": "347",
+"denominacion": "Base 3223",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 347 - Base 3223 - Maquina 11.pdf"
+},
+{
+"molde": "347",
+"denominacion": "Base 3223",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 347 - Base 3223 - Maquina 6.pdf"
+},
+{
+"molde": "354",
+"denominacion": "Tapon cerradura Acq.Transparente",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 354 - Tapon cerradura Acq.Transparente - Maquina 2.pdf"
+},
+{
+"molde": "365",
+"denominacion": "Base 3360 4+44 VITA06",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 365 - Base 3360 4+44 VITA06 - Maquina 11.pdf"
+},
+{
+"molde": "366",
+"denominacion": "Base 3344 4+44 VITA06",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 366 - Base 3344 4+44 VITA06 - Maquina 6.pdf"
+},
+{
+"molde": "367",
+"denominacion": "Tapa 3340 VITA 2006",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 367 - Tapa 3340 VITA 2006 - Maquina 2.pdf"
+},
+{
+"molde": "369",
+"denominacion": "Tapa 3320 VITA 2006",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 369 - Tapa 3320 VITA 2006 - Maquina 7.pdf"
+},
+{
+"molde": "371",
+"denominacion": "Puer.3312 18ABS VIT06",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 371 - Puer.3312 18ABS VIT06 - Maquina 5.pdf"
+},
+{
+"molde": "371",
+"denominacion": "Puer.3312 ABS Legrand",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 371 - Puer.3312 ABS Legrand - Maquina 11.pdf"
+},
+{
+"molde": "371",
+"denominacion": "Puer.3312 ABS Legrand",
+"maquina": 5,
+"version": "Antigua",
+"archivo": "Molde 371 - Puer.3312 ABS Legrand - Maquina 5 - Antigua.pdf"
+},
+{
+"molde": "371",
+"denominacion": "Puer.3312 ABS Legrand",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 371 - Puer.3312 ABS Legrand - Maquina 5.pdf"
+},
+{
+"molde": "372",
+"denominacion": "Puerta 3320ABS VITA06",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 372 - Puerta 3320ABS VITA06 - Maquina 6.pdf"
+},
+{
+"molde": "374",
+"denominacion": "Puer.3344 60PC VITA06",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 374 - Puer.3344 60PC VITA06 - Maquina 6.pdf"
+},
+{
+"molde": "375",
+"denominacion": "Carcasa 3960 495x125x107",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 375 - Carcasa 3960 495x125x107 - Maquina 10.pdf"
+},
+{
+"molde": "377",
+"denominacion": "Base 3950 495x125x107",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 377 - Base 3950 495x125x107 - Maquina 10.pdf"
+},
+{
+"molde": "377",
+"denominacion": "Base 3950 495x125x107",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 377 - Base 3950 495x125x107 - Maquina 7.pdf"
+},
+{
+"molde": "378",
+"denominacion": "Carcasa 3957",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 378 - Carcasa 3957 - Maquina 7.pdf"
+},
+{
+"molde": "379",
+"denominacion": "Base 3957",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 379 - Base 3957 - Maquina 9.pdf"
+},
+{
+"molde": "379",
+"denominacion": "Base 3957 negro",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 379 - Base 3957 negro - Maquina 5.pdf"
+},
+{
+"molde": "380",
+"denominacion": "Puer.Trans.3957",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 380 - Puer.Trans.3957 - Maquina 12.pdf"
+},
+{
+"molde": "380",
+"denominacion": "Puer.Trans.3957",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 380 - Puer.Trans.3957 - Maquina 7.pdf"
+},
+{
+"molde": "381",
+"denominacion": "Distancial Port.3957 3958",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 381 - Distancial Port.3957 3958 - Maquina 2.pdf"
+},
+{
+"molde": "382",
+"denominacion": "Carcasa 3958",
+"maquina": 7,
+"version": "Antigua",
+"archivo": "Molde 382 - Carcasa 3958 - Maquina 7 - Antigua.pdf"
+},
+{
+"molde": "382",
+"denominacion": "Carcasa 3958",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 382 - Carcasa 3958 - Maquina 7.pdf"
+},
+{
+"molde": "382",
+"denominacion": "Carcasa 3958 negro",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 382 - Carcasa 3958 negro - Maquina 7.pdf"
+},
+{
+"molde": "383",
+"denominacion": "Base 3958",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 383 - Base 3958 - Maquina 10.pdf"
+},
+{
+"molde": "383",
+"denominacion": "Base 3958",
+"maquina": 5,
+"version": "Antigua",
+"archivo": "Molde 383 - Base 3958 - Maquina 5 - Antigua.pdf"
+},
+{
+"molde": "383",
+"denominacion": "Base 3958",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 383 - Base 3958 - Maquina 5.pdf"
+},
+{
+"molde": "383",
+"denominacion": "Base 3958 negro",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 383 - Base 3958 negro - Maquina 5.pdf"
+},
+{
+"molde": "388",
+"denominacion": "Placa ciega PCE AcquaCombi",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 388 - Placa ciega PCE AcquaCombi - Maquina 12.pdf"
+},
+{
+"molde": "426",
+"denominacion": "Base 3420 ABS",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 426 - Base 3420 ABS - Maquina 5.pdf"
+},
+{
+"molde": "428",
+"denominacion": "Tapa 3014 ABS Gris 7035",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 428 - Tapa 3014 ABS Gris 7035 - Maquina 5.pdf"
+},
+{
+"molde": "428",
+"denominacion": "Tapa 3014 ABS Gris 7035",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 428 - Tapa 3014 ABS Gris 7035 - Maquina 7.pdf"
+},
+{
+"molde": "428",
+"denominacion": "Tapa 3014 WURTH",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 428 - Tapa 3014 WURTH - Maquina 9.pdf"
+},
+{
+"molde": "428",
+"denominacion": "Tapa Transparente 3044",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 428 - Tapa Transparente 3044 - Maquina 11.pdf"
+},
+{
+"molde": "429",
+"denominacion": "Cuerpo 3014 ABS Gris 7035",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 429 - Cuerpo 3014 ABS Gris 7035 - Maquina 6.pdf"
+},
+{
+"molde": "430",
+"denominacion": "Tuerca mariposa 3957 3958",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 430 - Tuerca mariposa 3957 3958 - Maquina 8.pdf"
+},
+{
+"molde": "444",
+"denominacion": "Base 3102 ABS Negro (Cajetin)",
+"maquina": 1,
+"version": "Principal",
+"archivo": "Molde 444 - Base 3102 ABS Negro (Cajetin) - Maquina 1.pdf"
+},
+{
+"molde": "447",
+"denominacion": "Base 3902 ABS Famatel",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 447 - Base 3902 ABS Famatel - Maquina 2.pdf"
+},
+{
+"molde": "447",
+"denominacion": "Base 3902 ABS Famatel",
+"maquina": 8,
+"version": "Antigua 1",
+"archivo": "Molde 447 - Base 3902 ABS Famatel - Maquina 8 - Antigua 1.pdf"
+},
+{
+"molde": "447",
+"denominacion": "Base 3902 ABS Famatel",
+"maquina": 8,
+"version": "Antigua 2",
+"archivo": "Molde 447 - Base 3902 ABS Famatel - Maquina 8 - Antigua 2.pdf"
+},
+{
+"molde": "447",
+"denominacion": "Base 3902 ABS Famatel",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 447 - Base 3902 ABS Famatel - Maquina 8.pdf"
+},
+{
+"molde": "448",
+"denominacion": "Carcasa ABS 3902 FME",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 448 - Carcasa ABS 3902 FME - Maquina 2.pdf"
+},
+{
+"molde": "448",
+"denominacion": "Carcasa ABS 3902 FME",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 448 - Carcasa ABS 3902 FME - Maquina 8.pdf"
+},
+{
+"molde": "449",
+"denominacion": "Puerta PC 3902",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 449 - Puerta PC 3902 - Maquina 12.pdf"
+},
+{
+"molde": "449",
+"denominacion": "Puerta PC 3902",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 449 - Puerta PC 3902 - Maquina 2.pdf"
+},
+{
+"molde": "451",
+"denominacion": "Base 3977",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 451 - Base 3977 - Maquina 6.pdf"
+},
+{
+"molde": "451",
+"denominacion": "Base 3977 Acq. Comb. 330x686",
+"maquina": 11,
+"version": "Antigua",
+"archivo": "Molde 451 - Base 3977 Acq. Comb. 330x686 - Maquina 11 - Antigua.pdf"
+},
+{
+"molde": "451",
+"denominacion": "Base 3977 Acq. Comb. 330x686",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 451 - Base 3977 Acq. Comb. 330x686 - Maquina 11.pdf"
+},
+{
+"molde": "452",
+"denominacion": "Carcasa 3978 Acq. combi 32EL + 6MOD",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 452 - Carcasa 3978 Acq. combi 32EL + 6MOD - Maquina 6.pdf"
+},
+{
+"molde": "452",
+"denominacion": "Carcasa 3978 Acq.Comb.32e ciega",
+"maquina": 6,
+"version": "Antigua",
+"archivo": "Molde 452 - Carcasa 3978 Acq.Comb.32e ciega - Maquina 6 - Antigua.pdf"
+},
+{
+"molde": "452",
+"denominacion": "Carcasa 3978 Acq.Comb.32e ciega",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 452 - Carcasa 3978 Acq.Comb.32e ciega - Maquina 6.pdf"
+},
+{
+"molde": "453",
+"denominacion": "Puer.Trans.Acq.Com16e",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 453 - Puer.Trans.Acq.Com16e - Maquina 10.pdf"
+},
+{
+"molde": "544",
+"denominacion": "Base Sup. 4e NUOVA",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 544 - Base Sup. 4e NUOVA - Maquina 12.pdf"
+},
+{
+"molde": "545",
+"denominacion": "Base Sup. 8e NUOVA",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 545 - Base Sup. 8e NUOVA - Maquina 12.pdf"
+},
+{
+"molde": "546",
+"denominacion": "Base Sup.12e NUOVA",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 546 - Base Sup.12e NUOVA - Maquina 12.pdf"
+},
+{
+"molde": "547",
+"denominacion": "Base Sup.18e NUOVA",
+"maquina": 4,
+"version": "Principal",
+"archivo": "Molde 547 - Base Sup.18e NUOVA - Maquina 4.pdf"
+},
+{
+"molde": "547",
+"denominacion": "Base Sup.18e NUOVA",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 547 - Base Sup.18e NUOVA - Maquina 7.pdf"
+},
+{
+"molde": "593",
+"denominacion": "Carcasa 3974",
+"maquina": 6,
+"version": "Antigua 1",
+"archivo": "Molde 593 - Carcasa 3974 - Maquina 6 - Antigua 1.pdf"
+},
+{
+"molde": "593",
+"denominacion": "Carcasa 3974",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 593 - Carcasa 3974 - Maquina 6.pdf"
+},
+{
+"molde": "594",
+"denominacion": "Tapa Caja MiniEstanca 3050 (90x43)",
+"maquina": 3,
+"version": "Antigua 1",
+"archivo": "Molde 594 - Tapa Caja MiniEstanca 3050 (90x43) - Maquina 3 - Antigua 1.pdf"
+},
+{
+"molde": "594",
+"denominacion": "Tapa Caja MiniEstanca 3050 (90x43)",
+"maquina": 3,
+"version": "Antigua 2",
+"archivo": "Molde 594 - Tapa Caja MiniEstanca 3050 (90x43) - Maquina 3 - Antigua 2.pdf"
+},
+{
+"molde": "594",
+"denominacion": "Tapa Caja MiniEstanca 3050 (90x43)",
+"maquina": 3,
+"version": "Antigua 3",
+"archivo": "Molde 594 - Tapa Caja MiniEstanca 3050 (90x43) - Maquina 3 - Antigua 3.pdf"
+},
+{
+"molde": "594",
+"denominacion": "Tapa Caja MiniEstanca 3050 (90x43)",
+"maquina": 3,
+"version": "Principal",
+"archivo": "Molde 594 - Tapa Caja MiniEstanca 3050 (90x43) - Maquina 3.pdf"
+},
+{
+"molde": "596",
+"denominacion": "Base Caja Mini Estanca 3050 (90x43)",
+"maquina": 4,
+"version": "Antigua 1",
+"archivo": "Molde 596 - Base Caja Mini Estanca 3050 (90x43) - Maquina 4 - Antigua 1.pdf"
+},
+{
+"molde": "596",
+"denominacion": "Base Caja Mini Estanca 3050 (90x43)",
+"maquina": 4,
+"version": "Antigua 2",
+"archivo": "Molde 596 - Base Caja Mini Estanca 3050 (90x43) - Maquina 4 - Antigua 2.pdf"
+},
+{
+"molde": "596",
+"denominacion": "Base Caja Mini Estanca 3050 (90x43)",
+"maquina": 4,
+"version": "Antigua 3",
+"archivo": "Molde 596 - Base Caja Mini Estanca 3050 (90x43) - Maquina 4 - Antigua 3.pdf"
+},
+{
+"molde": "596",
+"denominacion": "Base Caja Mini Estanca 3050 (90x43)",
+"maquina": 4,
+"version": "Antigua 4",
+"archivo": "Molde 596 - Base Caja Mini Estanca 3050 (90x43) - Maquina 4 - Antigua 4.pdf"
+},
+{
+"molde": "596",
+"denominacion": "Base Caja Mini Estanca 3050 (90x43)",
+"maquina": 4,
+"version": "Principal",
+"archivo": "Molde 596 - Base Caja Mini Estanca 3050 (90x43) - Maquina 4.pdf"
+},
+{
+"molde": "597",
+"denominacion": "Tapa Caja MiniEstanca 3051 (74x74)",
+"maquina": 3,
+"version": "Principal",
+"archivo": "Molde 597 - Tapa Caja MiniEstanca 3051 (74x74) - Maquina 3.pdf"
+},
+{
+"molde": "598",
+"denominacion": "Base Caja Mini Estanca 3051 (74x74)",
+"maquina": 4,
+"version": "Principal",
+"archivo": "Molde 598 - Base Caja Mini Estanca 3051 (74x74) - Maquina 4.pdf"
+},
+{
+"molde": "599",
+"denominacion": "Tapa Caja MiniEstanca 3052",
+"maquina": 3,
+"version": "Principal",
+"archivo": "Molde 599 - Tapa Caja MiniEstanca 3052 - Maquina 3.pdf"
+},
+{
+"molde": "60",
+"denominacion": "Carcasa NUOVA 4 elem. Ref.3504",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 60 - Carcasa NUOVA 4 elem. Ref.3504 - Maquina 12.pdf"
+},
+{
+"molde": "600",
+"denominacion": "Base Caja Mini Estanca 3052",
+"maquina": 4,
+"version": "Principal",
+"archivo": "Molde 600 - Base Caja Mini Estanca 3052 - Maquina 4.pdf"
+},
+{
+"molde": "606",
+"denominacion": "Base 3959",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 606 - Base 3959 - Maquina 11.pdf"
+},
+{
+"molde": "607",
+"denominacion": "Carcasa 3959",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 607 - Carcasa 3959 - Maquina 11.pdf"
+},
+{
+"molde": "607",
+"denominacion": "Carcasa 3959",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 607 - Carcasa 3959 - Maquina 5.pdf"
+},
+{
+"molde": "608",
+"denominacion": "Puerta 3959",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 608 - Puerta 3959 - Maquina 9.pdf"
+},
+{
+"molde": "613",
+"denominacion": "Pantalla Luminaria Eco-Led",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 613 - Pantalla Luminaria Eco-Led - Maquina 7.pdf"
+},
+{
+"molde": "63",
+"denominacion": "Tapa Opaca NUO 8 elem.",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 63 - Tapa Opaca NUO 8 elem. - Maquina 12.pdf"
+},
+{
+"molde": "64",
+"denominacion": "Carcasa NUOVA 12 elem. Ref.3512",
+"maquina": 12,
+"version": "Antigua",
+"archivo": "Molde 64 - Carcasa NUOVA 12 elem. Ref.3512 - Maquina 12 - Antigua.pdf"
+},
+{
+"molde": "64",
+"denominacion": "Carcasa NUOVA 12 elem. Ref.3512",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 64 - Carcasa NUOVA 12 elem. Ref.3512 - Maquina 12.pdf"
+},
+{
+"molde": "64",
+"denominacion": "Carcasa NUOVA 12 elem. Ref.3512",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 64 - Carcasa NUOVA 12 elem. Ref.3512 - Maquina 8.pdf"
+},
+{
+"molde": "65",
+"denominacion": "Tapa Opaca NUO 12 elem",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 65 - Tapa Opaca NUO 12 elem - Maquina 2.pdf"
+},
+{
+"molde": "65",
+"denominacion": "Tapa Opaca NUO 12 elem",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 65 - Tapa Opaca NUO 12 elem - Maquina 8.pdf"
+},
+{
+"molde": "651",
+"denominacion": "Carcasa 3928",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 651 - Carcasa 3928 - Maquina 10.pdf"
+},
+{
+"molde": "652",
+"denominacion": "Carcasa 3975 16 modul",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 652 - Carcasa 3975 16 modul - Maquina 5.pdf"
+},
+{
+"molde": "66",
+"denominacion": "Carcasa NUOVA 18 elem. Ref.3518",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 66 - Carcasa NUOVA 18 elem. Ref.3518 - Maquina 7.pdf"
+},
+{
+"molde": "660",
+"denominacion": "Aro universal 2018",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 660 - Aro universal 2018 - Maquina 7.pdf"
+},
+{
+"molde": "670",
+"denominacion": "Cono  20 1",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 670 - Cono  20 1 - Maquina 2.pdf"
+},
+{
+"molde": "671",
+"denominacion": "Tapa 3025 ( 60)",
+"maquina": 9,
+"version": "Antigua",
+"archivo": "Molde 671 - Tapa 3025 ( 60) - Maquina 9 - Antigua.pdf"
+},
+{
+"molde": "671",
+"denominacion": "Tapa 3025 ( 60)",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 671 - Tapa 3025 ( 60) - Maquina 9.pdf"
+},
+{
+"molde": "672",
+"denominacion": "Base 3025 ( 60)",
+"maquina": 10,
+"version": "Antigua",
+"archivo": "Molde 672 - Base 3025 ( 60) - Maquina 10 - Antigua.pdf"
+},
+{
+"molde": "672",
+"denominacion": "Base 3025 ( 60)",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 672 - Base 3025 ( 60) - Maquina 10.pdf"
+},
+{
+"molde": "673",
+"denominacion": "Tapa 3026 (65 65)",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 673 - Tapa 3026 (65 65) - Maquina 9.pdf"
+},
+{
+"molde": "674",
+"denominacion": "Base 3026 (65 65)",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 674 - Base 3026 (65 65) - Maquina 10.pdf"
+},
+{
+"molde": "675",
+"denominacion": "Tapa 3027 ( 70)",
+"maquina": 9,
+"version": "Principal",
+"archivo": "Molde 675 - Tapa 3027 ( 70) - Maquina 9.pdf"
+},
+{
+"molde": "676",
+"denominacion": "Base 3027 ( 70)",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 676 - Base 3027 ( 70) - Maquina 10.pdf"
+},
+{
+"molde": "684",
+"denominacion": "Regleta 12 modulos acqua",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 684 - Regleta 12 modulos acqua - Maquina 8.pdf"
+},
+{
+"molde": "686",
+"denominacion": "Cuerpo Maneta Peq.",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 686 - Cuerpo Maneta Peq. - Maquina 8.pdf"
+},
+{
+"molde": "687",
+"denominacion": "Corredera Sup. Inf. Maneta Peq.",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 687 - Corredera Sup. Inf. Maneta Peq. - Maquina 12.pdf"
+},
+{
+"molde": "687",
+"denominacion": "Corredera Sup. Inf. Maneta Peq.",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 687 - Corredera Sup. Inf. Maneta Peq. - Maquina 8.pdf"
+},
+{
+"molde": "688",
+"denominacion": "Cuerpo Maneta Gde.",
+"maquina": 8,
+"version": "Antigua 1",
+"archivo": "Molde 688 - Cuerpo Maneta Gde. - Maquina 8 - Antigua 1.pdf"
+},
+{
+"molde": "688",
+"denominacion": "Cuerpo Maneta Gde.",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 688 - Cuerpo Maneta Gde. - Maquina 8.pdf"
+},
+{
+"molde": "689",
+"denominacion": "Corredera Sup. Inf. Maneta Gde.",
+"maquina": 12,
+"version": "Principal",
+"archivo": "Molde 689 - Corredera Sup. Inf. Maneta Gde. - Maquina 12.pdf"
+},
+{
+"molde": "689",
+"denominacion": "Corredera Sup. Inf. Maneta Gde.",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 689 - Corredera Sup. Inf. Maneta Gde. - Maquina 8.pdf"
+},
+{
+"molde": "691",
+"denominacion": "Muelle nuova derecho izquierdo",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 691 - Muelle nuova derecho izquierdo - Maquina 8.pdf"
+},
+{
+"molde": "712",
+"denominacion": "Base mecanismos Emp. 1Mec. 3102",
+"maquina": 1,
+"version": "Antigua 1",
+"archivo": "Molde 712 - Base mecanismos Emp. 1Mec. 3102 - Maquina 1 - Antigua 1.pdf"
+},
+{
+"molde": "712",
+"denominacion": "Base mecanismos Emp. 1Mec. 3102",
+"maquina": 1,
+"version": "Antigua 2",
+"archivo": "Molde 712 - Base mecanismos Emp. 1Mec. 3102 - Maquina 1 - Antigua 2.pdf"
+},
+{
+"molde": "712",
+"denominacion": "Base mecanismos Emp. 1Mec. 3102",
+"maquina": 1,
+"version": "Principal",
+"archivo": "Molde 712 - Base mecanismos Emp. 1Mec. 3102 - Maquina 1.pdf"
+},
+{
+"molde": "733",
+"denominacion": "Cuerpo caja suspension",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 733 - Cuerpo caja suspension - Maquina 7.pdf"
+},
+{
+"molde": "734",
+"denominacion": "Soporte regleta caja suspension",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 734 - Soporte regleta caja suspension - Maquina 2.pdf"
+},
+{
+"molde": "735",
+"denominacion": "Placa ciega caja suspension",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 735 - Placa ciega caja suspension - Maquina 2.pdf"
+},
+{
+"molde": "735",
+"denominacion": "Placa petroquelada caja suspension",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 735 - Placa petroquelada caja suspension - Maquina 2.pdf"
+},
+{
+"molde": "735",
+"denominacion": "Placa prensaestopas caja suspension",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 735 - Placa prensaestopas caja suspension - Maquina 2.pdf"
+},
+{
+"molde": "738",
+"denominacion": "Base recarga EV",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 738 - Base recarga EV - Maquina 5.pdf"
+},
+{
+"molde": "739",
+"denominacion": "Carcasa recarga EV",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 739 - Carcasa recarga EV - Maquina 5.pdf"
+},
+{
+"molde": "743",
+"denominacion": "Distrib.luz inf. sup. recarga EV",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 743 - Distrib.luz inf. sup. recarga EV - Maquina 7.pdf"
+},
+{
+"molde": "744",
+"denominacion": "Base toma 43021 Blanca",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 744 - Base toma 43021 Blanca - Maquina 8.pdf"
+},
+{
+"molde": "744",
+"denominacion": "Base toma 43024 Verde 43022 Negra",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 744 - Base toma 43024 Verde 43022 Negra - Maquina 8.pdf"
+},
+{
+"molde": "758",
+"denominacion": "Junta portalamparas",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 758 - Junta portalamparas - Maquina 8.pdf"
+},
+{
+"molde": "761",
+"denominacion": "Tapones fijacion cargador EV",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 761 - Tapones fijacion cargador EV - Maquina 2.pdf"
+},
+{
+"molde": "763",
+"denominacion": "Base 3918",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 763 - Base 3918 - Maquina 11.pdf"
+},
+{
+"molde": "764",
+"denominacion": "Carcasa 3918",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 764 - Carcasa 3918 - Maquina 11.pdf"
+},
+{
+"molde": "765",
+"denominacion": "Puerta 3918 PC",
+"maquina": 11,
+"version": "Antigua 1",
+"archivo": "Molde 765 - Puerta 3918 PC - Maquina 11 - Antigua 1.pdf"
+},
+{
+"molde": "765",
+"denominacion": "Puerta 3918 PC",
+"maquina": 11,
+"version": "Antigua 2",
+"archivo": "Molde 765 - Puerta 3918 PC - Maquina 11 - Antigua 2.pdf"
+},
+{
+"molde": "765",
+"denominacion": "Puerta 3918 PC",
+"maquina": 11,
+"version": "Principal",
+"archivo": "Molde 765 - Puerta 3918 PC - Maquina 11.pdf"
+},
+{
+"molde": "766",
+"denominacion": "Cuerpo maneta",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 766 - Cuerpo maneta - Maquina 8.pdf"
+},
+{
+"molde": "767",
+"denominacion": "Corredera inferior superior",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 767 - Corredera inferior superior - Maquina 8.pdf"
+},
+{
+"molde": "768",
+"denominacion": "Bisagra-1 -2",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 768 - Bisagra-1 -2 - Maquina 8.pdf"
+},
+{
+"molde": "769",
+"denominacion": "Soporte canal usa Tope guia canal 71504",
+"maquina": 7,
+"version": "Antigua",
+"archivo": "Molde 769 - Soporte canal usa Tope guia canal 71504 - Maquina 7 - Antigua.pdf"
+},
+{
+"molde": "769",
+"denominacion": "Soporte canal usa Tope guia canal 71504",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 769 - Soporte canal usa Tope guia canal 71504 - Maquina 7.pdf"
+},
+{
+"molde": "770",
+"denominacion": "Tapa y tapeta mecanismos canal 71504",
+"maquina": 7,
+"version": "Principal",
+"archivo": "Molde 770 - Tapa y tapeta mecanismos canal 71504 - Maquina 7.pdf"
+},
+{
+"molde": "777",
+"denominacion": "Cierre Aqua",
+"maquina": 2,
+"version": "Principal",
+"archivo": "Molde 777 - Cierre Aqua - Maquina 2.pdf"
+},
+{
+"molde": "778",
+"denominacion": "Base ICT",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 778 - Base ICT - Maquina 6.pdf"
+},
+{
+"molde": "779",
+"denominacion": "Carcasa Distribucion",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 779 - Carcasa Distribucion - Maquina 6.pdf"
+},
+{
+"molde": "779",
+"denominacion": "Carcasa ICT",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 779 - Carcasa ICT - Maquina 6.pdf"
+},
+{
+"molde": "780",
+"denominacion": "Puerta Distribucion",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 780 - Puerta Distribucion - Maquina 5.pdf"
+},
+{
+"molde": "780",
+"denominacion": "Puerta Distribucion",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 780 - Puerta Distribucion - Maquina 6.pdf"
+},
+{
+"molde": "780",
+"denominacion": "Puerta Distribucion ciega Puerta ICT",
+"maquina": 6,
+"version": "Principal",
+"archivo": "Molde 780 - Puerta Distribucion ciega Puerta ICT - Maquina 6.pdf"
+},
+{
+"molde": "780",
+"denominacion": "Puerta ICT",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 780 - Puerta ICT - Maquina 5.pdf"
+},
+{
+"molde": "781",
+"denominacion": "Distanciales ICT",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 781 - Distanciales ICT - Maquina 10.pdf"
+},
+{
+"molde": "782",
+"denominacion": "Caja empotrar DIA4 60x43",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 782 - Caja empotrar DIA4 60x43 - Maquina 8.pdf"
+},
+{
+"molde": "783",
+"denominacion": "Caja empotrar diam 60x61.5",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 783 - Caja empotrar diam 60x61.5 - Maquina 8.pdf"
+},
+{
+"molde": "802",
+"denominacion": "Tapa Bisagra Armario Poliester",
+"maquina": 8,
+"version": "Antigua",
+"archivo": "Molde 802 - Tapa Bisagra Armario Poliester - Maquina 8 - Antigua.pdf"
+},
+{
+"molde": "802",
+"denominacion": "Tapa Bisagra Armario Poliester",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 802 - Tapa Bisagra Armario Poliester - Maquina 8.pdf"
+},
+{
+"molde": "803",
+"denominacion": "Tapon estanco fijaciones",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 803 - Tapon estanco fijaciones - Maquina 8.pdf"
+},
+{
+"molde": "804",
+"denominacion": "Plataforma elevacion Plancha",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 804 - Plataforma elevacion Plancha - Maquina 8.pdf"
+},
+{
+"molde": "805",
+"denominacion": "Soporte Brida Pladur ASTRA",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 805 - Soporte Brida Pladur ASTRA - Maquina 8.pdf"
+},
+{
+"molde": "806",
+"denominacion": "Aldaba Brida Pladur ASTRA",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 806 - Aldaba Brida Pladur ASTRA - Maquina 8.pdf"
+},
+{
+"molde": "807",
+"denominacion": "Plantilla pared Pladur ASTRA",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 807 - Plantilla pared Pladur ASTRA - Maquina 8.pdf"
+},
+{
+"molde": "826",
+"denominacion": "Base Pladur 300x150x60",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 826 - Base Pladur 300x150x60 - Maquina 10.pdf"
+},
+{
+"molde": "827",
+"denominacion": "Tapa caja Pladur 300x150x60",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 827 - Tapa caja Pladur 300x150x60 - Maquina 10.pdf"
+},
+{
+"molde": "828",
+"denominacion": "Base Empotrar 300x150x60",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 828 - Base Empotrar 300x150x60 - Maquina 10.pdf"
+},
+{
+"molde": "829",
+"denominacion": "Tapa Caja Empotrar 300x150x60",
+"maquina": 10,
+"version": "Principal",
+"archivo": "Molde 829 - Tapa Caja Empotrar 300x150x60 - Maquina 10.pdf"
+},
+{
+"molde": "830",
+"denominacion": "Llave armario SMC DB3",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 830 - Llave armario SMC DB3 - Maquina 8.pdf"
+},
+{
+"molde": "838",
+"denominacion": "Puerta distribucion 18 M",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 838 - Puerta distribucion 18 M - Maquina 5.pdf"
+},
+{
+"molde": "839",
+"denominacion": "Marco distribucion 18 M",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 839 - Marco distribucion 18 M - Maquina 5.pdf"
+},
+{
+"molde": "840",
+"denominacion": "Base Empotrar 18 ASTRA",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 840 - Base Empotrar 18 ASTRA - Maquina 5.pdf"
+},
+{
+"molde": "841",
+"denominacion": "Puerta distribucion 28 M",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 841 - Puerta distribucion 28 M - Maquina 5.pdf"
+},
+{
+"molde": "842",
+"denominacion": "Marco distribucion 28 M",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 842 - Marco distribucion 28 M - Maquina 5.pdf"
+},
+{
+"molde": "843",
+"denominacion": "Base Empotrar 28 ASTRA",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 843 - Base Empotrar 28 ASTRA - Maquina 5.pdf"
+},
+{
+"molde": "844",
+"denominacion": "Puerta distribucion 54 M",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 844 - Puerta distribucion 54 M - Maquina 5.pdf"
+},
+{
+"molde": "845",
+"denominacion": "Marco distribucion 54 M",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 845 - Marco distribucion 54 M - Maquina 5.pdf"
+},
+{
+"molde": "846",
+"denominacion": "Base Empotrar 54 ASTRA",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 846 - Base Empotrar 54 ASTRA - Maquina 5.pdf"
+},
+{
+"molde": "847",
+"denominacion": "Separador nuevo 1+1 ASTRA",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 847 - Separador nuevo 1+1 ASTRA - Maquina 8.pdf"
+},
+{
+"molde": "850",
+"denominacion": "Angulo cierre central",
+"maquina": 8,
+"version": "Principal",
+"archivo": "Molde 850 - Angulo cierre central - Maquina 8.pdf"
+},
+{
+"molde": "866",
+"denominacion": "Base Empotrar 42 ASTRA",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 866 - Base Empotrar 42 ASTRA - Maquina 5.pdf"
+},
+{
+"molde": "867",
+"denominacion": "Marco distribucion 42-RE",
+"maquina": 5,
+"version": "Secundaria",
+"archivo": "Molde 867 - Marco distribucion 42-RE - Maquina 5 - Secundaria.pdf"
+},
+{
+"molde": "867",
+"denominacion": "Marco distribucion 42-RE",
+"maquina": 5,
+"version": "Principal",
+"archivo": "Molde 867 - Marco distribucion 42-RE - Maquina 5.pdf"
+}
+]

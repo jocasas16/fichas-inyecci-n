@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#1f5fbf">
+<title>Fichas de inyección · Famatel</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<style>
+  :root { --azul:#1f5fbf; --rojo:#c8102e; --gris:#f2f4f7; --borde:#d5dae1; --texto:#1d2430; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; color:var(--texto); background:#fff; }
+  header { position:sticky; top:0; z-index:10; background:var(--azul); color:#fff; padding:14px 18px; display:flex; align-items:center; gap:14px; }
+  header h1 { font-size:20px; margin:0; font-weight:600; flex:1; }
+  header button { background:rgba(255,255,255,.18); color:#fff; border:0; border-radius:10px; font-size:17px; padding:10px 16px; cursor:pointer; }
+  header button[hidden] { display:none; }
+  main { padding:18px; max-width:1100px; margin:0 auto; }
+  .buscar { width:100%; font-size:20px; padding:14px 16px; border:2px solid var(--borde); border-radius:12px; outline:none; }
+  .buscar:focus { border-color:var(--azul); }
+  .rejilla { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:12px; margin-top:16px; }
+  .tarjeta { background:var(--gris); border:2px solid transparent; border-radius:14px; padding:14px 16px; text-align:left; font:inherit; color:inherit; cursor:pointer; min-height:78px; }
+  .tarjeta:active { border-color:var(--azul); }
+  .tarjeta .num { font-size:24px; font-weight:700; color:var(--azul); }
+  .tarjeta .den { font-size:15px; margin-top:4px; line-height:1.3; }
+  .titulo { font-size:24px; font-weight:700; margin:4px 0 4px; }
+  .sub { color:#5b6575; font-size:16px; margin-bottom:18px; }
+  .maquinas { display:flex; flex-wrap:wrap; gap:14px; }
+  .maq { font:inherit; font-size:22px; font-weight:600; padding:22px 30px; border-radius:14px; border:0; background:var(--azul); color:#fff; cursor:pointer; min-width:150px; }
+  .maq small { display:block; font-size:14px; font-weight:400; opacity:.85; margin-top:4px; }
+  .versiones { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+  .ver { font:inherit; font-size:16px; padding:10px 16px; border-radius:999px; border:2px solid var(--borde); background:#fff; cursor:pointer; }
+  .ver.activa { background:var(--azul); border-color:var(--azul); color:#fff; }
+  .ver.antigua:not(.activa) { color:#5b6575; }
+  .barra { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:12px; }
+  .barra a, .barra button { font:inherit; font-size:16px; padding:10px 16px; border-radius:10px; border:2px solid var(--borde); background:#fff; color:var(--texto); text-decoration:none; cursor:pointer; }
+  .aviso { background:#fff4e5; border:1px solid #f0c27b; border-radius:10px; padding:10px 14px; margin-bottom:12px; font-size:15px; }
+  #paginas canvas { display:block; width:100%; height:auto; margin:0 0 14px; box-shadow:0 1px 6px rgba(0,0,0,.18); background:#fff; }
+  .vacio, .cargando { color:#5b6575; font-size:18px; padding:30px 0; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <button id="atras" hidden>&larr; Volver</button>
+  <h1 id="cabecera">Fichas de inyección</h1>
+</header>
+<main id="app"><div class="cargando">Cargando…</div></main>
+
+<script>
+pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+
+const app = document.getElementById('app');
+const atras = document.getElementById('atras');
+const cabecera = document.getElementById('cabecera');
+let fichas = [], moldes = [], textoBusqueda = '';
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const numMolde = m => { const n = parseInt(m, 10); return isNaN(n) ? 1e9 : n; };
+
+// Orden de versiones: Principal, Principal 1, Principal 2, Secundaria, Antigua, Antigua 1, Antigua 2...
+function pesoVersion(v) {
+  const t = norm(v), n = parseInt((t.match(/\d+/) || ['0'])[0], 10);
+  if (t.startsWith('principal')) return n;
+  if (t.startsWith('secundaria')) return 100 + n;
+  if (t.startsWith('antigua')) return 200 + n;
+  return 300;
+}
+const esAntigua = v => norm(v).startsWith('antigua');
+
+function leerRuta() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  return { molde: p.get('molde'), maquina: p.get('maquina'), version: p.get('version') };
+}
+function ir(params) {
+  const p = new URLSearchParams();
+  for (const [k, v] of Object.entries(params)) if (v != null) p.set(k, v);
+  location.hash = p.toString();
+}
+
+function pintar() {
+  const r = leerRuta();
+  if (r.molde && r.maquina) return vistaFicha(r.molde, +r.maquina, r.version);
+  if (r.molde) return vistaMaquinas(r.molde);
+  vistaMoldes();
+}
+
+function vistaMoldes() {
+  atras.hidden = true;
+  cabecera.textContent = 'Fichas de inyección';
+  document.title = 'Fichas de inyección · Famatel';
+  app.innerHTML = `<input class="buscar" id="buscar" type="search" inputmode="search"
+      placeholder="Buscar molde (número o nombre)…" autocomplete="off" value="${esc(textoBusqueda)}">
+    <div class="rejilla" id="lista"></div>`;
+  const input = document.getElementById('buscar');
+  const lista = document.getElementById('lista');
+  const filtrar = () => {
+    textoBusqueda = input.value;
+    const q = norm(input.value.trim());
+    const res = moldes.filter(m => !q || norm(m.molde).startsWith(q) || norm(m.denominacion).includes(q));
+    lista.innerHTML = res.length ? res.map(m => `
+      <button class="tarjeta" data-molde="${esc(m.molde)}">
+        <div class="num">${esc(m.molde)}</div>
+        <div class="den">${esc(m.denominacion)}</div>
+      </button>`).join('') : '<div class="vacio">No hay ningún molde con ese número o nombre.</div>';
+  };
+  input.addEventListener('input', filtrar);
+  lista.addEventListener('click', e => {
+    const b = e.target.closest('[data-molde]');
+    if (b) ir({ molde: b.dataset.molde });
+  });
+  filtrar();
+}
+
+function vistaMaquinas(molde) {
+  const delMolde = fichas.filter(f => f.molde === molde);
+  if (!delMolde.length) return ir({});
+  const maqs = [...new Set(delMolde.map(f => f.maquina))].sort((a, b) => a - b);
+  // Si solo hay una máquina, vamos directos a la ficha
+  if (maqs.length === 1) { history.replaceState(null, '', '#molde=' + encodeURIComponent(molde) + '&maquina=' + maqs[0]); return pintar(); }
+  atras.hidden = false;
+  cabecera.textContent = 'Molde ' + molde;
+  const den = delMolde.find(f => pesoVersion(f.version) === 0)?.denominacion || delMolde[0].denominacion;
+  app.innerHTML = `<div class="titulo">Molde ${esc(molde)}</div><div class="sub">${esc(den)}</div>
+    <div class="sub">Elige la máquina:</div>
+    <div class="maquinas">${maqs.map(q => {
+      const n = delMolde.filter(f => f.maquina === q).length;
+      return `<button class="maq" data-maq="${q}">Máquina ${q}${n > 1 ? `<small>${n} versiones</small>` : ''}</button>`;
+    }).join('')}</div>`;
+  app.querySelector('.maquinas').addEventListener('click', e => {
+    const b = e.target.closest('[data-maq]');
+    if (b) ir({ molde, maquina: b.dataset.maq });
+  });
+}
+
+let tareaRender = 0;
+async function vistaFicha(molde, maquina, version) {
+  const versiones = fichas.filter(f => f.molde === molde && f.maquina === maquina)
+    .sort((a, b) => pesoVersion(a.version) - pesoVersion(b.version));
+  if (!versiones.length) return ir({ molde });
+  const ficha = versiones.find(f => f.version === version) || versiones[0];
+  atras.hidden = false;
+  cabecera.textContent = `Molde ${molde} · Máquina ${maquina}`;
+  document.title = `${molde} · Máq. ${maquina} · Fichas`;
+  const url = 'fichas/' + encodeURIComponent(ficha.archivo);
+  app.innerHTML = `
+    <div class="titulo">Molde ${esc(molde)} · Máquina ${maquina}</div>
+    <div class="sub">${esc(ficha.denominacion)}</div>
+    ${versiones.length > 1 ? `<div class="versiones">${versiones.map(v =>
+      `<button class="ver ${v === ficha ? 'activa' : ''} ${esAntigua(v.version) ? 'antigua' : ''}" data-ver="${esc(v.version)}">${esc(v.version)}</button>`).join('')}</div>` : ''}
+    ${esAntigua(ficha.version) ? '<div class="aviso">Atención: esta es una ficha antigua. La vigente es la principal.</div>' : ''}
+    <div class="barra">
+      <a href="${url}" target="_blank" rel="noopener">Abrir PDF</a>
+      <a href="${url}" download>Descargar</a>
+    </div>
+    <div id="paginas"><div class="cargando">Cargando ficha…</div></div>`;
+  const vb = app.querySelector('.versiones');
+  if (vb) vb.addEventListener('click', e => {
+    const b = e.target.closest('[data-ver]');
+    if (b) ir({ molde, maquina, version: b.dataset.ver });
+  });
+
+  const mia = ++tareaRender;
+  const cont = document.getElementById('paginas');
+  try {
+    const pdf = await pdfjsLib.getDocument(url).promise;
+    if (mia !== tareaRender) return;
+    cont.innerHTML = '';
+    const ancho = cont.clientWidth || 800;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+    for (let i = 1; i <= pdf.numPages; i++) {
+      const pag = await pdf.getPage(i);
+      if (mia !== tareaRender) return;
+      const vp0 = pag.getViewport({ scale: 1 });
+      const vp = pag.getViewport({ scale: (ancho / vp0.width) * dpr });
+      const c = document.createElement('canvas');
+      c.width = vp.width; c.height = vp.height;
+      cont.appendChild(c);
+      await pag.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+    }
+  } catch (err) {
+    if (mia !== tareaRender) return;
+    cont.innerHTML = `<div class="vacio">No se ha podido mostrar la ficha aquí. Pulsa «Abrir PDF».</div>`;
+    console.error(err);
+  }
+}
+
+atras.addEventListener('click', () => {
+  const r = leerRuta();
+  if (r.maquina) {
+    const nMaq = new Set(fichas.filter(f => f.molde === r.molde).map(f => f.maquina)).size;
+    ir(nMaq > 1 ? { molde: r.molde } : {});
+  } else ir({});
+});
+window.addEventListener('hashchange', () => { tareaRender++; pintar(); window.scrollTo(0, 0); });
+
+fetch('fichas.json', { cache: 'no-cache' })
+  .then(r => r.json())
+  .then(datos => {
+    fichas = datos.map(f => ({ ...f, molde: String(f.molde) }));
+    const porMolde = new Map();
+    for (const f of fichas) {
+      const actual = porMolde.get(f.molde);
+      if (!actual || pesoVersion(f.version) < pesoVersion(actual.version)) porMolde.set(f.molde, f);
+    }
+    moldes = [...porMolde.values()]
+      .map(f => ({ molde: f.molde, denominacion: f.denominacion }))
+      .sort((a, b) => numMolde(a.molde) - numMolde(b.molde) || a.molde.localeCompare(b.molde));
+    pintar();
+  })
+  .catch(() => { app.innerHTML = '<div class="vacio">No se ha podido cargar la lista de fichas.</div>'; });
+</script>
+</body>
+</html>
